@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+{{#with user}}
+{{!--<h1>Hello {{user.name}}</h1>
+<p>Email: {{user.email}}</p>--}}
+<h1> Hello{{name}}</h1>
+<p>Email: {{email}}</p>
+{{/with}}
+
+{{#if user.mahasiswa}}
+   <p>Status adalah mahasiswa</p>
+{{else}}
+   <p>Status bukan mahasiswa</p>
+{{/if}}
+
+<h3>Hobi</h3>
+<ul>
+    {{#each user.Hobi}}
+       <li>{{this}}</li>
+    {{/each}}
+</ul>
+
+<h3>Mata Kuliah</h3>
+<ul>
+    {{#each user.mata_kuliah}}
+       <li>
+            {{nama}}
+            {{#if lulus}}
+                - Lulus
+            {{else}}
+                - Tidak Lulus
+            {{/if}}
+       </li>
+    {{/each}}
+</ul>
+
+</body>
+</html>
